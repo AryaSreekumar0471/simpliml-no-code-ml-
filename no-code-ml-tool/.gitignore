@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# User session workspaces and generated datasets (never commit data)
+simpliml/uploads/
+uploads/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local environment overrides
+.env
